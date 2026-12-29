@@ -1,0 +1,8 @@
+Python is a simple, popular, and powerful programming language! Learning Python is fun because Python helps beginners write clean code and solve real problems.
+
+Every day, students practice Python programming with small projects. Small projects build confidence: you write code, test your code, fix small errors, and learn something new!
+
+Loops, functions, and conditions are the building blocks of Python. With loops, a program can repeat tasks. With functions, code stays organized and easy to read. With conditions, a program can make smart decisions.
+
+Do you want to improve your programming skills? Practice writing Python code every day! Read simple examples, count words in a text file, build a number guessing game, and enjoy the process of learning.
+2
